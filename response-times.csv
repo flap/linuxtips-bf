@@ -499,3 +499,13 @@ timestamp_utc,source,url,http_code,dns_ms,connect_ms,tls_ms,ttfb_ms,total_ms
 2026-12-18T07:33:15Z,github-actions,https://pimenta.dev/profile.jpg,200,54,189,332,468,694
 2026-12-18T07:33:17Z,github-actions,https://pimenta.dev/profile.jpg,200,70,205,346,482,708
 2026-12-18T07:33:19Z,github-actions,https://pimenta.dev/profile.jpg,200,85,222,364,517,726
+2026-12-18T14:23:49Z,github-actions,https://pimenta.dev,200,47,161,284,399,424
+2026-12-18T14:23:50Z,github-actions,https://pimenta.dev,200,73,188,309,425,451
+2026-12-18T14:23:52Z,github-actions,https://pimenta.dev,200,55,169,290,405,430
+2026-12-18T14:23:53Z,github-actions,https://pimenta.dev,200,72,186,306,433,446
+2026-12-18T14:23:54Z,github-actions,https://pimenta.dev,200,73,188,313,430,455
+2026-12-18T14:23:55Z,github-actions,https://pimenta.dev/profile.jpg,200,24,137,258,373,564
+2026-12-18T14:23:57Z,github-actions,https://pimenta.dev/profile.jpg,200,43,159,280,409,586
+2026-12-18T14:23:58Z,github-actions,https://pimenta.dev/profile.jpg,200,44,158,279,394,585
+2026-12-18T14:24:00Z,github-actions,https://pimenta.dev/profile.jpg,200,20,134,253,367,556
+2026-12-18T14:24:01Z,github-actions,https://pimenta.dev/profile.jpg,200,83,197,314,442,615
